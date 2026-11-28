@@ -1,0 +1,271 @@
+@media (min-width: 1500px) {
+  main {
+    padding-top: 50px;
+  }
+
+}
+
+@media (max-width: 1150px) {
+  main {
+    padding: 35px 27px 45px;
+  }
+
+  .topbar {
+    padding: 0 27px;
+  }
+
+  .feature-top .small {
+    display: none;
+  }
+
+  .chapter-feature {
+    padding: 25px 23px 0;
+  }
+
+  .chapter-feature h2 {
+    font-size: 26px;
+  }
+
+  .chapter-footnote {
+    gap: 12px;
+  }
+
+  .progress-panel {
+    padding: 24px 18px;
+  }
+
+  .lesson-layout {
+    grid-template-columns: 170px minmax(0, 1fr);
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .margin-note {
+    padding-right: 0;
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 250px;
+    transform: translateX(-100%);
+    visibility: hidden;
+  }
+
+  .mobile-nav-open .sidebar {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .mobile-nav-open {
+    overflow: hidden;
+  }
+
+  .shell {
+    margin-left: 0;
+  }
+
+  .topbar {
+    height: 70px;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--paper);
+  }
+
+  .header-left, .header-right {
+    gap: 12px;
+  }
+
+  .breadcrumb {
+    font-size: 10px;
+  }
+
+  .breadcrumb span {
+    margin: 0 5px;
+  }
+
+  .lesson-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lesson-menu {
+    position: static;
+    max-height: 150px;
+    overflow: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reading {
+    padding: 24px;
+  }
+
+  .journal-welcome h1 {
+    font-size: 48px;
+  }
+
+  .margin-note {
+    display: none;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    padding: 0 18px;
+  }
+
+  .breadcrumb {
+    display: none;
+  }
+
+  .theme-toggle {
+    padding: 8px 3px;
+  }
+
+  .theme-toggle span {
+    font-size: 10px;
+  }
+
+  .profile {
+    font-size: 10px;
+    padding: 10px 12px;
+  }
+
+  main {
+    padding: 30px 19px 40px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .journal-welcome {
+    padding-bottom: 25px;
+  }
+
+  .journal-welcome h1 {
+    font-size: 39px;
+    letter-spacing: -1.7px;
+  }
+
+  .journal-welcome p {
+    font-size: 12px;
+  }
+
+  .desk-grid, .journal-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .chapter-feature {
+    padding: 23px 22px 0;
+  }
+
+  .chapter-feature h2 {
+    font-size: 28px;
+  }
+
+  .progress-panel {
+    padding: 23px;
+  }
+
+  .progress-dial {
+    margin-bottom: 24px;
+  }
+
+  .journal-grid {
+    margin-top: 29px;
+  }
+
+  .reward-strip {
+    gap: 13px;
+    flex-wrap: wrap;
+  }
+
+  .reward-strip > div {
+    flex: 1;
+  }
+
+  .reward-strip > a {
+    margin-left: 53px;
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .search {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .reading {
+    padding: 21px 17px;
+  }
+
+  .reading h2 {
+    font-size: 24px;
+  }
+
+  .section-heading {
+    align-items: center;
+  }
+
+  .lesson-actions {
+    flex-wrap: wrap;
+  }
+
+  .editor-actions {
+    flex-wrap: wrap;
+  }
+
+  .editor-head span {
+    max-width: 150px;
+    text-align: right;
+    font-size: 9px;
+  }
+
+  .path-item {
+    padding: 14px 12px;
+    gap: 9px;
+  }
+
+  .path-buttons {
+    gap: 4px;
+  }
+
+  .path-buttons .secondary {
+    padding: 9px;
+  }
+
+  .panel {
+    padding: 21px;
+  }
+
+  .panel .section-heading {
+    flex-wrap: wrap;
+  }
+
+  footer {
+    padding: 0 19px 25px;
+  }
+
+  footer span:last-child {
+    display: none;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+
+}

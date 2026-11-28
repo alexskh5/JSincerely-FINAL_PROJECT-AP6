@@ -1,0 +1,263 @@
+/* Lesson styles */
+.lesson-layout {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 25px
+}
+
+.lesson-menu {
+  align-self: start;
+  position: sticky;
+  top: 20px;
+  padding: 15px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px
+}
+
+.lesson-menu a {
+  display: block;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--muted)
+}
+
+.lesson-menu a.current {
+  background: var(--accent-soft);
+  color: var(--accent)
+}
+
+.lesson-menu a.completed {
+  color: var(--mint)
+}
+
+.reading {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 30px;
+  border-radius: 13px
+}
+
+.reading p {
+  color: var(--muted);
+  font-size: 16px
+}
+
+.reading h2 {
+  font-size: 25px;
+  margin-top: 13px
+}
+
+.reading h3 {
+  margin-top: 26px
+}
+
+.code-example {
+  background: var(--surface-soft);
+  padding: 19px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--mint);
+  font: 12px/1.9 ui-monospace,SFMono-Regular,Consolas,monospace
+}
+
+.tip {
+  background: var(--purple);
+  border-left: 3px solid var(--lavender);
+  padding: 13px 17px;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 20px 0;
+  color: var(--lavender)
+}
+
+.playground {
+  margin-top: 24px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #35453d;
+  background: #1e2c25
+}
+
+.editor-head {
+  padding: 13px 18px;
+  color: #c7d2c9;
+  font-size: 11px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #37463d
+}
+
+.editor-head span {
+  color: #8c9d90
+}
+
+.editor {
+  display: block;
+  width: 100%;
+  min-height: 220px;
+  resize: vertical;
+  border: 0;
+  background: #1e2c25;
+  color: #e3ebdc;
+  font: 12px/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;
+  padding: 20px;
+  tab-size: 2
+}
+
+.editor:focus {
+  outline: 2px solid #9caf6e;
+  outline-offset: -2px
+}
+
+.editor-actions {
+  padding: 12px 18px;
+  display: flex;
+  gap: 9px;
+  align-items: center
+}
+
+.run-button {
+  background: #d8eaa2;
+  color: #29442d;
+  border: 0;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700
+}
+
+.secondary {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 10px 14px;
+  border-radius: 7px;
+  color: var(--ink);
+  font-size: 11px
+}
+
+.editor-actions .secondary {
+  background: transparent;
+  color: #b4c0b5;
+  border-color: #48574b
+}
+
+.output {
+  background: #15221b;
+  color: #c8d6c6;
+  padding: 17px 20px;
+  min-height: 80px;
+  white-space: pre-wrap;
+  font: 12px/1.8 ui-monospace,monospace;
+  border-top: 1px solid #37463d
+}
+
+.exercise {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 18px
+}
+
+.exercise p {
+  margin: 4px 0;
+  font-size: 13px
+}
+
+.lesson-actions {
+  margin-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px
+}
+
+.check-result {
+  padding: 12px 0;
+  font-size: 12px;
+  color: var(--mint);
+  line-height: 1.7
+}
+
+.check-result.error {
+  color: var(--error)
+}
+
+/* Beginner explanations and everyday connections shown before the code example. */
+.plain-definition {
+  margin-top: 22px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--mint-soft);
+}
+
+.reading .plain-definition p {
+  margin: 10px 0 0;
+  color: var(--mint);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.reading .analogy-intro {
+  font-size: 12px;
+}
+
+.analogy-list {
+  display: grid;
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 26px;
+}
+
+.analogy-card {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 13px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  overflow-wrap: anywhere;
+}
+
+.analogy-number {
+  display: grid;
+  place-items: center;
+  align-self: start;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  color: var(--lavender);
+  background: var(--purple);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.analogy-card h4 {
+  margin: 4px 0 8px;
+  font-size: 14px;
+}
+
+.reading .analogy-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.reading .analogy-card .analogy-connection {
+  margin-top: 10px;
+  color: var(--lavender);
+}
+
+@media (max-width: 520px) {
+  .analogy-card {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 9px;
+  }
+}

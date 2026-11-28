@@ -1,0 +1,492 @@
+/* Landing-specific layout;
+shared lesson content and routes remain independent. */
+.launch-hero {
+  position: relative;
+  isolation: isolate;
+  text-align: center;
+  padding: 36px 10px 54px;
+}
+
+.hero-glow {
+  position: absolute;
+  inset: -45px -20px -130px;
+  z-index: -1;
+  background: radial-gradient(ellipse at 50% 20%, #7755d333, transparent 65%);
+  pointer-events: none;
+}
+
+.release-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 25px;
+  padding: 10px 15px;
+  font-size: 14px;
+  background: var(--surface);
+}
+
+.release-pill span {
+  color: var(--mint);
+  font-size: 12px;
+}
+
+.launch-hero h1 {
+  font-size: clamp(38px, 4.8vw, 72px);
+  font-weight: 600;
+  line-height: 1.09;
+  letter-spacing: -2.6px;
+  margin: 30px 0 24px;
+}
+
+.launch-hero h1 > span {
+  color: var(--accent);
+  background: linear-gradient(100deg, var(--accent), var(--mint));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.launch-hero > p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+.launch-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 19px;
+}
+
+.launch-actions .primary, .launch-actions .secondary {
+  padding: 14px 23px;
+  font-size: 16px;
+}
+
+.launch-hero .hero-personal {
+  font-size: 13px;
+}
+
+.pattern-studio {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: 0 25px 65px #05081726;
+}
+
+.studio-copy {
+  padding: 36px;
+}
+
+.studio-copy h2 {
+  font-size: 33px;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin: 18px 0;
+  font-weight: 600;
+}
+
+.studio-copy > p {
+  font-size: 16px;
+}
+
+.preview-switch {
+  display: inline-flex;
+  flex-wrap: wrap;
+  padding: 5px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  gap: 3px;
+  margin-top: 12px;
+}
+
+.preview-switch button {
+  border: 0;
+  border-radius: 5px;
+  padding: 10px 13px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.preview-switch button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.studio-copy .preview-note {
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+.live-code-window {
+  background: #090f1c;
+  color: #e1e9f5;
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+.live-code-header {
+  display: flex;
+  gap: 15px;
+  padding: 19px 23px;
+  border-bottom: 1px solid #29344b;
+  color: #a6b6cf;
+  font-size: 12px;
+}
+
+.live-code-header > span:first-child {
+  color: #66718b;
+  letter-spacing: 3px;
+}
+
+.live-code-header .live-label {
+  margin-left: auto;
+  color: #79dbb5;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+#pattern-code {
+  padding: 30px 24px;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 14px/1.9 ui-monospace, SFMono-Regular, Consolas, monospace;
+  color: #d6c7ff;
+}
+
+.live-code-output {
+  padding: 18px 24px;
+  border-top: 1px solid #29344b;
+  margin-top: auto;
+}
+
+.console-label {
+  color: #a6b6cf;
+  font: 12px ui-monospace, monospace;
+  margin-right: 15px;
+}
+
+#pattern-result {
+  color: #79dbb5;
+  font: 17px ui-monospace, monospace;
+}
+
+#pattern-explanation {
+  color: #a6b6cf;
+  font-size: 14px;
+  margin: 10px 0 0;
+}
+
+#pattern-lesson-link {
+  font-size: 14px;
+  color: #ccb6ff;
+  padding: 0 24px 23px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.course-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  padding: 34px 0;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 52px;
+}
+
+.course-facts > div {
+  padding-left: 22px;
+  border-left: 1px solid var(--line);
+}
+
+.course-facts strong {
+  display: block;
+  font-size: 29px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.course-facts span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.featured-patterns > .section-heading h2 {
+  font-size: 31px;
+  font-weight: 600;
+}
+
+.pattern-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.pattern-feature {
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.factory-feature {
+  background: linear-gradient(135deg, var(--accent-soft), var(--surface) 75%);
+}
+
+.singleton-feature {
+  background: linear-gradient(135deg, var(--mint-soft), var(--surface) 75%);
+}
+
+.pattern-category {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 1.4px;
+}
+
+.pattern-glyph {
+  position: absolute;
+  right: 24px;
+  top: 22px;
+  font: 24px ui-monospace, monospace;
+  color: var(--accent);
+}
+
+.singleton-feature .pattern-glyph {
+  color: var(--mint);
+}
+
+.pattern-feature h3 {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 30px 0 13px;
+}
+
+.pattern-feature p {
+  font-size: 16px;
+  max-width: 390px;
+}
+
+.pattern-feature-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 25px;
+}
+
+.pattern-feature-bottom span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.pattern-feature-bottom a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.learning-overview {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 35px;
+  margin-top: 55px;
+}
+
+.reading-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.reading-row:hover .reading-title {
+  color: var(--accent);
+}
+
+.reading-icon {
+  color: var(--accent);
+  font-size: 22px;
+}
+
+.reading-title {
+  font-size: 16px;
+}
+
+.reading-title small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.reading-action {
+  color: var(--muted);
+  font-size: 13px;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.learning-status {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px;
+  background: var(--surface);
+}
+
+.completion-number {
+  display: block;
+  font-size: 46px;
+  font-weight: 500;
+  margin-top: 15px;
+}
+
+.completion-number span {
+  font-size: 20px;
+  color: var(--muted);
+}
+
+.learning-status p {
+  font-size: 14px;
+}
+
+.learning-status-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.learning-status-links a {
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.landing-close {
+  text-align: center;
+  border-top: 1px solid var(--line);
+  margin-top: 60px;
+  padding: 50px 15px 20px;
+}
+
+.landing-close h2 {
+  font-size: clamp(32px, 4vw, 49px);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 20px 0 27px;
+  letter-spacing: -1.5px;
+}
+
+.landing-close .primary {
+  font-size: 16px;
+}
+
+@media (max-width: 1050px) {
+  .studio-copy {
+    padding: 25px;
+  }
+
+  .studio-copy h2 {
+    font-size: 29px;
+  }
+
+  .pattern-studio {
+    grid-template-columns: 1fr;
+  }
+
+  .live-code-window {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+}
+
+@media (max-width: 600px) {
+  .launch-hero {
+    padding: 17px 0 35px;
+  }
+
+  .launch-hero h1 {
+    font-size: 39px;
+    letter-spacing: -1.6px;
+  }
+
+  .launch-hero > p {
+    font-size: 16px;
+  }
+
+  .release-pill {
+    font-size: 13px;
+    border-radius: 12px;
+  }
+
+  .release-pill span {
+    font-size: 12px;
+  }
+
+  .launch-actions {
+    flex-direction: column;
+  }
+
+  .studio-copy {
+    padding: 22px;
+  }
+
+  .live-code-header {
+    padding: 17px 18px;
+    gap: 10px;
+  }
+
+  #pattern-code {
+    padding: 24px 18px;
+    font-size: 13px;
+  }
+
+  .course-facts {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 10px;
+    margin-bottom: 34px;
+  }
+
+  .course-facts > div {
+    padding-left: 15px;
+  }
+
+  .pattern-feature-grid, .learning-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .pattern-feature {
+    padding: 24px;
+  }
+
+  .featured-patterns > .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .reading-row {
+    gap: 10px;
+  }
+
+  .reading-action {
+    font-size: 12px;
+  }
+
+}

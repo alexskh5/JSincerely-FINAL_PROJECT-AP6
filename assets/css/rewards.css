@@ -1,0 +1,132 @@
+/* Chapter completion medal and non-interactive future chapter previews. */
+.reward-card {
+  max-width: 840px;
+  margin: 25px auto;
+  padding: 42px 28px;
+  text-align: center;
+  background: var(--surface);
+}
+
+.reward-card.earned {
+  background: var(--mint-soft);
+  border-color: var(--line);
+}
+
+.reward-card h2 {
+  margin-top: 15px;
+  font-size: 29px;
+}
+
+.reward-card > p {
+  max-width: 510px;
+  margin: 12px auto;
+}
+
+.reward-card .primary {
+  margin-top: 15px;
+}
+
+.reward-recipient {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.reward-progress {
+  max-width: 360px;
+  margin: 24px auto 8px;
+}
+
+.medal {
+  position: relative;
+  width: 120px;
+  height: 145px;
+  margin: 0 auto 25px;
+}
+
+.medal::before,
+.medal::after {
+  content: '';
+  position: absolute;
+  top: 68px;
+  width: 35px;
+  height: 66px;
+  background: #698451;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+}
+
+.medal::before {
+  left: 22px;
+  transform: rotate(16deg);
+}
+
+.medal::after {
+  right: 22px;
+  transform: rotate(-16deg);
+}
+
+.medal-face {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 108px;
+  height: 108px;
+  margin: auto;
+  border: 7px solid #d8ba67;
+  border-radius: 50%;
+  background: #f5df96;
+  box-shadow: inset 0 0 0 2px #f9edc0, 0 8px 18px #7f78341a;
+  color: #93712b;
+  font-size: 47px;
+}
+
+.medal-pending {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+.upcoming-chapters {
+  max-width: 840px;
+  margin: 25px auto 0;
+}
+
+.upcoming-chapters h2 {
+  margin-top: 13px;
+}
+
+.upcoming-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.chapter-preview {
+  padding: 22px;
+  border: 1px dashed var(--line);
+  border-radius: 11px;
+  background: var(--surface-soft);
+}
+
+.chapter-preview h3 {
+  margin-top: 16px;
+}
+
+.chapter-preview p {
+  font-size: 12px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 520px) {
+  .reward-card {
+    padding: 30px 18px;
+  }
+
+  .reward-card h2 {
+    font-size: 25px;
+  }
+
+  .upcoming-grid {
+    grid-template-columns: 1fr;
+  }
+}

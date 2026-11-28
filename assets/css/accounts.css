@@ -1,0 +1,91 @@
+dialog {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 32px;
+  max-width: 480px;
+  width: calc(100% - 30px);
+}
+
+dialog::backdrop {
+  background: #06090db3;
+  backdrop-filter: blur(5px);
+}
+
+dialog h2 {
+  margin-top: 14px;
+}
+
+dialog label {
+  display: block;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+dialog input {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 11px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.two-fields {
+  display: flex;
+  gap: 14px;
+}
+
+.two-fields label {
+  flex: 1;
+  min-width: 0;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  border: 0;
+  background: none;
+  font-size: 25px;
+  color: var(--muted);
+}
+
+.text-button {
+  display: block;
+  margin: 16px auto 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: 12px;
+}
+
+#account-error {
+  color: var(--error);
+  font-size: 12px;
+}
+
+#toast {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 14px 23px;
+  border-radius: 8px;
+  z-index: 80;
+  display: none;
+  font-size: 12px;
+  max-width: calc(100vw - 30px);
+}
+
+.empty {
+  padding: 35px;
+  text-align: center;
+  color: var(--muted);
+  grid-column: 1/-1;
+}

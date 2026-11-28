@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="JavaScript, sincerely for you. Learn through clear lessons, everyday analogies, and real coding practice.">
+    <title>JSincerely — JavaScript, sincerely for you</title>
+    <link rel="stylesheet" href="assets/css/main.css?v=3">
+  </head>
+  <body>
+    <!-- The menu becomes an icon rail on desktop and a drawer on phones. -->
+    <a class="skip-link" href="#app">Skip to content</a>
+    <aside class="sidebar" id="app-sidebar" aria-label="Learning navigation">
+      <a class="brand" href="#home" aria-label="JSincerely home" title="JSincerely home">
+        <span class="brand-mark" aria-hidden="true">js.</span>
+        <span class="brand-word">JSincerely<span class="brand-signature">a little code, just for you.</span></span>
+      </a>
+      <div class="workspace">YOUR LEARNING SPACE</div>
+      <nav>
+        <a href="#home" data-nav="home" aria-label="Overview" title="Overview"><span class="nav-icon" aria-hidden="true">◫</span><span class="nav-label">Overview</span><span class="nav-index" aria-hidden="true">01</span></a>
+        <a href="#catalog" data-nav="catalog" aria-label="The chapters" title="The chapters"><span class="nav-icon" aria-hidden="true">▤</span><span class="nav-label">The chapters</span><span class="nav-index" aria-hidden="true">02</span></a>
+        <a href="#path" data-nav="path" aria-label="Your own route" title="Your own route"><span class="nav-icon" aria-hidden="true">⌁</span><span class="nav-label">Your own route</span><span class="nav-index" aria-hidden="true">03</span></a>
+        <a href="#rewards" data-nav="rewards" aria-label="Little victories" title="Little victories"><span class="nav-icon" aria-hidden="true">✧</span><span class="nav-label">Little victories</span><span class="nav-index" aria-hidden="true">04</span></a>
+      </nav>
+      <div class="side-bottom"><span class="sidebar-dot"></span><span class="side-caption">Your pace is a good pace.<small>AP6 / JavaScript studio</small></span></div>
+    </aside>
+    <button class="nav-backdrop" id="nav-backdrop" aria-label="Close navigation" tabindex="-1" hidden></button>
+
+    <div class="shell">
+      <header class="topbar">
+        <div class="header-left">
+          <button class="icon-button" id="menu-toggle" aria-label="Collapse navigation" aria-controls="app-sidebar" aria-expanded="true">☰</button>
+          <div class="breadcrumb">Your learning <span>/</span> <strong id="page-label">Overview</strong></div>
+        </div>
+        <div class="header-right">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode">☼ <span>Light mode</span></button>
+          <button class="profile" id="profile-button">Make it yours <span>↗</span></button>
+        </div>
+      </header>
+      <main id="app" tabindex="-1"></main>
+      <footer><span>Made for the way you learn.</span><span>JSincerely / JavaScript, sincerely for you.</span></footer>
+    </div>
+
+    <!-- Shared account dialog: handlers live in src/features/accounts.js. -->
+    <dialog id="account-dialog">
+      <form id="account-form">
+        <button type="button" class="close" id="close-account" aria-label="Close">×</button>
+        <div class="eyebrow">YOUR OWN LITTLE LEARNING SPACE</div>
+        <h2 id="account-title">Let’s make it personal.</h2>
+        <p id="account-description">Create a local profile to keep your learning journey.</p>
+        <div id="name-fields" class="two-fields">
+          <label>
+            First name
+            <input name="first" autocomplete="given-name" maxlength="40" required>
+          </label>
+          <label>
+            Last name
+            <input name="last" autocomplete="family-name" maxlength="40" required>
+          </label>
+        </div>
+        <label>
+          Email
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <label>
+          Date of birth
+          <input name="dob" type="date" required>
+        </label>
+        <p class="small">
+          Classroom demo: profiles stay in this browser. Birthday login is not secure authentication.
+          Use sample details for your demo.
+        </p>
+        <p id="account-error" role="alert"></p>
+        <button class="primary" type="submit" id="account-submit">Create my profile ↗</button>
+        <button class="text-button" type="button" id="toggle-account">Already have a profile? Log in</button>
+      </form>
+    </dialog>
+
+    <div id="toast" role="status"></div>
+    <!-- One module entry point; its imports connect the rest of the application. -->
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

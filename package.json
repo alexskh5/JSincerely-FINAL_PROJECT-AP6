@@ -1,0 +1,12 @@
+{
+  "name": "jsincerely-final-project",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A beginner JavaScript learning studio for AP6 final project",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "test": "node tests/verify.mjs",
+    "examples": "node examples/run-all.js"
+  }
+}

@@ -1,0 +1,8 @@
+footer {
+  padding: 0 40px 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 10px;
+  color: var(--muted);
+}
